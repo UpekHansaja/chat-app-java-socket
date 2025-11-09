@@ -1,0 +1,14 @@
+# Java
+*.class
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# compressed files
+*.zip
+*.tar.gz
+*.rar
